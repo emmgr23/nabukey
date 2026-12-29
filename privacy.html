@@ -41,7 +41,7 @@
     <img src="icone-sombre.png" alt="">
     <div>
       <h1>NabuKey Privacy Policy</h1>
-      <p class="date">Effective November 18, 2026</p>
+      <p class="date">Effective December 29, 2026</p>
     </div>
   </header>
   <nav class="langues"><a href="#en">English</a><a href="#fr">Français</a></nav>
@@ -52,10 +52,12 @@
     <h2>What stays on your iPhone</h2>
     <ul>
       <li>The text you type, your corrections, the words the keyboard learns and your typing statistics.</li>
-      <li>Voice dictation, transcribed on the device by the built-in speech models. Audio is never recorded to a file and never sent anywhere, unless you choose an online AI model for dictation (see below).</li>
+      <li>Voice dictation, transcribed on the device by the built-in speech models. Dictation audio is never recorded to a file and never sent anywhere, unless you choose an online AI model for dictation (see below).</li>
+      <li>The notes you record or import in the Notes page: the audio and its transcript, made on the device. They stay on your iPhone. The text of a note is sent to an AI only if you connect one (see below).</li>
       <li>Translation and correction, done on the device by default.</li>
       <li>Your clipboard history and the snippets you save in Memory.</li>
-      <li>A diagnostic log, kept on the device for a few days. It leaves your iPhone only if you choose to share it yourself, or to send it with a problem report (see below).</li>
+      <li>What you save in Secret Memory, encrypted in the iPhone keychain and opened with Face ID, Touch ID or your passcode. It is not synced to iCloud and not included in problem reports. Face ID is handled by iOS: NabuKey never receives your face or fingerprint data.</li>
+      <li>A diagnostic log, kept on the device for 30 days. It leaves your iPhone only if you choose to share it yourself, or to send it with a problem report (see below).</li>
     </ul>
 
     <h2>Full Access</h2>
@@ -70,7 +72,7 @@
           <li><em>Feature requests</em>: the requests, comments, votes and reports you post, with an automatic pseudonym (for example "Otter42"), your app language and the date. Everyone using the board can read requests and comments. Reports are visible to the developer only.</li>
           <li><em>Invitations</em>: your invitation code, the first name you choose to show to your friends (empty by default) and the number of friends who joined.</li>
           <li><em>News</em>: one view record per news item you open, used only to count views.</li>
-          <li><em>Problem reports</em> (Report, only when you send one): the description you write, the diagnostic log of the last three days with the words you typed removed (you can read it before sending), a screenshot only if you attach one, your device model, iOS version, app version and language, your pseudonym, and your conversation with the developer. Visible only to you and the developer.</li>
+          <li><em>Problem reports</em> (Report, only when you send one): the description you write, the diagnostic log of the last 30 days with the words you typed removed (you can read it before sending), a screenshot only if you attach one, your device model, iOS version, app version and language, your pseudonym, and your conversation with the developer. Visible only to you and the developer.</li>
           <li><em>Known issues</em>: problems the developer publishes for everyone to read. When you tap Me too, a record with your anonymous identifier is stored; others see only the count.</li>
         </ul>
       </li>
@@ -86,6 +88,7 @@
           <li><em>Correction</em>: the text you ask to correct.</li>
           <li><em>Translation</em>: the text you translate.</li>
           <li><em>Prompts</em>: the text you copy or write for a prompt, the prompt itself, and the image when you use one.</li>
+          <li><em>Notes</em>: the text of the note, never its audio, to write the summary, tasks and decisions.</li>
         </ul>
         Nothing else is sent: not what you type outside these functions, not your clipboard history, not your learned words or statistics.</li>
       <li><strong>Who receives it.</strong> Only the provider you configured, at the address shown in the permission screen, directly from your iPhone with your own API key. It never passes through us: we have no server.</li>
@@ -105,8 +108,9 @@
 
     <h2>Retention and deletion</h2>
     <ul>
-      <li>Typing data, learned words, statistics, clipboard history and Memory stay on your iPhone until you delete them in the app or delete the app.</li>
-      <li>The diagnostic log is kept on your iPhone for a few days, then deleted automatically.</li>
+      <li>Typing data, learned words, statistics, clipboard history, Memory and notes stay on your iPhone until you delete them in the app or delete the app.</li>
+      <li>Secret Memory stays in the iPhone keychain until you delete its entries in the app. Delete them before you delete the app: iOS can keep keychain items after an app is removed.</li>
+      <li>The diagnostic log is kept on your iPhone for 30 days, then deleted automatically.</li>
       <li>Your private iCloud data stays until you delete it (Settings, your name, iCloud, Manage Storage).</li>
       <li>Feature requests and comments stay on the public board until you delete them from the app.</li>
       <li>Problem reports, with their log and screenshot, stay until you or the developer delete them in the app. Me too stays until you tap it again.</li>
@@ -134,16 +138,18 @@
 
   <section id="fr" lang="fr">
     <h1 style="font-size:24px">Politique de confidentialité de NabuKey</h1>
-    <p class="date">En vigueur depuis le 18 novembre 2026</p>
+    <p class="date">En vigueur depuis le 29 décembre 2026</p>
     <div class="resume" style="margin-top:20px"><p><strong>En bref.</strong> NabuKey n'a ni serveur ni compte à lui. Aucune publicité, aucune mesure d'audience, aucun pistage, et rien de vous n'est vendu. Ce que vous tapez, dictez et copiez est traité sur votre iPhone. Une donnée ne quitte l'appareil que si vous utilisez une fonction qui en a besoin, et seulement vers l'endroit décrit ci dessous.</p></div>
 
     <h2>Ce qui reste sur votre iPhone</h2>
     <ul>
       <li>Le texte que vous tapez, vos corrections, les mots que le clavier apprend et vos statistiques de frappe.</li>
-      <li>La dictée, transcrite sur l'appareil par les modèles intégrés. Le son n'est jamais enregistré dans un fichier ni envoyé, sauf si vous choisissez un modèle d'IA en ligne pour la dictée (voir plus bas).</li>
+      <li>La dictée, transcrite sur l'appareil par les modèles intégrés. Le son d'une dictée n'est jamais enregistré dans un fichier ni envoyé, sauf si vous choisissez un modèle d'IA en ligne pour la dictée (voir plus bas).</li>
+      <li>Les notes que vous enregistrez ou importez dans la page Notes : le son et sa transcription, faite sur l'appareil. Elles restent sur votre iPhone. Le texte d'une note ne part vers une IA que si vous en connectez une (voir plus bas).</li>
       <li>La traduction et la correction, faites sur l'appareil par défaut.</li>
       <li>L'historique du presse papiers et ce que vous gardez dans Mémoire.</li>
-      <li>Un journal de diagnostic, gardé quelques jours sur l'appareil. Il n'en sort que si vous le partagez vous même, ou l'envoyez avec un signalement (voir plus bas).</li>
+      <li>Ce que vous gardez dans la Mémoire secrète, chiffré dans le trousseau de l'iPhone et ouvert avec Face ID, Touch ID ou votre code. Rien n'est synchronisé avec iCloud, et rien ne part dans un signalement. Face ID est géré par iOS : NabuKey ne reçoit jamais de données sur votre visage ou votre empreinte.</li>
+      <li>Un journal de diagnostic, gardé 30 jours sur l'appareil. Il n'en sort que si vous le partagez vous même, ou l'envoyez avec un signalement (voir plus bas).</li>
     </ul>
 
     <h2>Accès complet</h2>
@@ -158,7 +164,7 @@
           <li><em>Demandes de fonctionnalités</em> : les demandes, commentaires, votes et signalements que vous publiez, avec un pseudonyme automatique (par exemple « Otter42 »), la langue de l'app et la date. Tous les utilisateurs du tableau peuvent lire les demandes et les commentaires. Les signalements ne sont visibles que par le développeur.</li>
           <li><em>Invitations</em> : votre code d'invitation, le prénom que vous choisissez de montrer à vos amis (vide par défaut) et le nombre d'amis venus.</li>
           <li><em>Nouveautés</em> : une fiche de vue par nouveauté ouverte, qui ne sert qu'à compter les vues.</li>
-          <li><em>Signalements de problème</em> (Signaler, seulement quand vous en envoyez un) : la description que vous écrivez, le journal de diagnostic des trois derniers jours sans les mots que vous avez tapés (vous pouvez le lire avant l'envoi), une capture d'écran seulement si vous en joignez une, le modèle de l'appareil, la version d'iOS, la version et la langue de l'app, votre pseudonyme, et votre discussion avec le développeur. Visibles seulement par vous et le développeur.</li>
+          <li><em>Signalements de problème</em> (Signaler, seulement quand vous en envoyez un) : la description que vous écrivez, le journal de diagnostic des 30 derniers jours sans les mots que vous avez tapés (vous pouvez le lire avant l'envoi), une capture d'écran seulement si vous en joignez une, le modèle de l'appareil, la version d'iOS, la version et la langue de l'app, votre pseudonyme, et votre discussion avec le développeur. Visibles seulement par vous et le développeur.</li>
           <li><em>Problèmes connus</em> : des problèmes que le développeur publie et que tout le monde peut lire. Quand vous touchez Moi aussi, une fiche avec votre identifiant anonyme est gardée ; les autres n'en voient que le nombre.</li>
         </ul>
       </li>
@@ -174,6 +180,7 @@
           <li><em>Correction</em> : le texte que vous demandez de corriger.</li>
           <li><em>Traduction</em> : le texte que vous traduisez.</li>
           <li><em>Prompts</em> : le texte que vous copiez ou écrivez pour un prompt, le prompt lui même, et l'image quand vous en utilisez une.</li>
+          <li><em>Notes</em> : le texte de la note, jamais son audio, pour écrire le résumé, les tâches et les décisions.</li>
         </ul>
         Rien d'autre ne part : ni ce que vous tapez hors de ces fonctions, ni l'historique du presse papiers, ni les mots appris ou les statistiques.</li>
       <li><strong>Qui le reçoit.</strong> Seulement le fournisseur que vous avez configuré, à l'adresse affichée dans l'écran d'accord, directement depuis votre iPhone avec votre propre clé. Rien ne passe par nous : nous n'avons aucun serveur.</li>
@@ -193,8 +200,9 @@
 
     <h2>Conservation et suppression</h2>
     <ul>
-      <li>Les données de frappe, les mots appris, les statistiques, l'historique du presse papiers et Mémoire restent sur votre iPhone jusqu'à ce que vous les effaciez dans l'app ou supprimiez l'app.</li>
-      <li>Le journal de diagnostic est gardé quelques jours sur l'iPhone, puis effacé automatiquement.</li>
+      <li>Les données de frappe, les mots appris, les statistiques, l'historique du presse papiers, Mémoire et les notes restent sur votre iPhone jusqu'à ce que vous les effaciez dans l'app ou supprimiez l'app.</li>
+      <li>La Mémoire secrète reste dans le trousseau de l'iPhone jusqu'à ce que vous supprimiez ses entrées dans l'app. Supprimez les avant d'effacer l'app : iOS peut garder des éléments du trousseau après la suppression d'une app.</li>
+      <li>Le journal de diagnostic est gardé 30 jours sur l'iPhone, puis effacé automatiquement.</li>
       <li>Vos données iCloud privées restent jusqu'à ce que vous les supprimiez (Réglages, votre nom, iCloud, Gérer le stockage).</li>
       <li>Les demandes et commentaires restent sur le tableau public jusqu'à ce que vous les supprimiez depuis l'app.</li>
       <li>Les signalements, avec leur journal et leur capture, restent jusqu'à ce que vous ou le développeur les supprimiez dans l'app. Moi aussi reste jusqu'à ce que vous le touchiez de nouveau.</li>
